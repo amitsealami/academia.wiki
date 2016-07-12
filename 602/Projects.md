@@ -1,4 +1,3 @@
-# Projects
 Below are the projects that will be assigned to groups. Value of each
 project is specified with it. A project of value will require that
 number of groups. For example, a project of value 0.5 will be assigned
