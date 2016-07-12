@@ -90,7 +90,7 @@ segments.
 
 In billing system, bill of faculty member will be generated. A Sample is
 provided in Figure 1.
-![Sample of Bill](images/602/bill_form.jpg)
+![Sample of Bill](images/bill_form.jpg)
 *Figure 1: Sample of bill*
 
 #### Type
@@ -136,6 +136,8 @@ Dept. of University of Dhaka and Curzon Hall main exam room. This requires seat 
 
 Seat planning in table format. Can be a CSV file. A sample is shown in Figure 2.
 ![Figure 2: MIT Seat Plan](images/602/seat_plan.jpg)
+
+*Figure 2: Sample Seat plan*
 
 #### Type
 
