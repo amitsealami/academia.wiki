@@ -1,1 +1,1 @@
-![MSSE Course Policy](images/CoursePolicy/MSSE course policy.svg)
+![MSSE Course Policy](images/CoursePolicy/msse.svg)

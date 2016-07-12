@@ -3,4 +3,4 @@ Overview
   - [Course overview](Course overview)
   - [Projects](Projects)
 - Course Policy
-    - [MSSE][msse]
+    - [MSSE](msse)
