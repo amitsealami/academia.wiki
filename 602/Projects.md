@@ -19,7 +19,7 @@ segments.
 
 In billing system, bill of faculty member will be generated. A Sample is
 provided in Figure 1.
-![Sample of Bill](images/bill_form.jpg)
+![Sample of Bill](images/602/bill_form.jpg)
 *Figure 1: Sample of bill*
 
 ### Type
