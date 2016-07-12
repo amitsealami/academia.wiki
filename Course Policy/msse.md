@@ -1,1 +1,1 @@
-![msse course policy](https://raw.githubusercontent.com/wiki/amitsealami/academia/images/CoursePolicy/msse.png)
+![MSSE Course Policy](images/CoursePolicy/msse.png)
