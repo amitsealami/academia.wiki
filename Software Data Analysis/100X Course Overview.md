@@ -3,7 +3,7 @@ The course is divided to two major segments, which are Literature Study (before 
 ## Literature Study
 Students are required to study and prepare full reports on provided research papers for the period before mid term.
 
-Reports will answer the following questions:
+Reports will answer questions including but not limited to the following ones:
 
 - What is the broad domain?
 - What is the problem?
@@ -29,7 +29,7 @@ Implementation, considering of 100 marks, are distributed as follows:
 
 Please note that substantial extension in the implementation of paper will count as 10% of the total course marks, separate from the above distribution of marks.
 
-### Course Marks distribution
+## Course Marks distribution
 
 Final Marks - 50%
 
