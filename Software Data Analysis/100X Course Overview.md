@@ -28,3 +28,18 @@ Implementation, considering of 100 marks, are distributed as follows:
 - Final Presentation 15%
 
 Please note that substantial extension in the implementation of paper will count as 10% of the total course marks, separate from the above distribution of marks.
+
+### Course Marks distribution
+
+Final Marks - 50%
+
+ - Final Examination - 40%
+ - Substantial Extension in Implementation - 10%
+
+Continuous Evaluation - 50%
+
+ - Mid term Exam - 10%
+ - Implementation - 20%
+ - Reports and Presentation - 20%
+
+Please check [course policy](MSSE Policy) for further details.

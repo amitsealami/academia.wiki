@@ -1,6 +1,6 @@
 Overview
 - Course Policy
-    - [MSSE](msse)
+    - [MSSE](MSSE Policy)
 
 BSSE
 - 602
