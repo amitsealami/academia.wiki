@@ -4,7 +4,7 @@ Overview
 
 BSSE
 - 602
-  - [Course overview](Course overview)
+  - [Course overview](602 Course overview)
   - [Projects](Projects)
 
 MSSE
