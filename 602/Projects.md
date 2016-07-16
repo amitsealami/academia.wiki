@@ -15,6 +15,7 @@ Projects, with the values are:
 
 ### General Requirements
 The following are the general requirements of all the projects for MIS course.
+
 1. SRS will be included in the project
 2. Project itself will be open source
 3. Open source technologies must be used
