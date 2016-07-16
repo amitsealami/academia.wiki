@@ -1,8 +1,10 @@
-Below are the projects that will be assigned to groups. Value of each
+Projects will be assigned to groups. Value of each
 project is specified with it. A project of value will require that
 number of groups. For example, a project of value 0.5 will be assigned
 to half a group, therefore – the group will have to take on another
 project of value 0.5. A project of value 3 will be assigned to 3 groups.
+
+Projects, with the values are:
 
 1.  Billing Systems (1)
 2.  Events / Projects Activity Management (0.5)
@@ -10,6 +12,15 @@ project of value 0.5. A project of value 3 will be assigned to 3 groups.
 4.  Seat Planning (0.5)
 5.  Expenditure Management (1)
 6.  Course Management (3)
+
+### General Requirements
+The following are the general requirements of all the projects for MIS course.
+1. SRS will be included in the project
+2. Project itself will be open source
+3. Open source technologies must be used
+4. Must be hosted using open source technologies (if web based)
+5. Will have to be maintained through classroom.github.com. Link details will be specified by course supervisors
+6. Will contain a manual
 
 Requirements of each project and description are provided in next
 segments.
