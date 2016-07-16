@@ -1,7 +1,7 @@
 The course is divided to two major segments, which are Literature Study (before midterm) and Implementation (after midterm).
 
 ## Literature Study
-Students are required to study and prepare full reports on research papers for the period before mid term. The research papers for session 2016 can be accessed from [here](https://goo.gl/OfHurf). 
+Students are required to study and prepare full reports on research papers for the period before mid term. The research papers for session 2016 can be accessed from [here](https://goo.gl/OfHurf).
 
 Reports will answer questions including but not limited to the following ones:
 
@@ -40,6 +40,7 @@ Continuous Evaluation - 50%
 
  - Mid term Exam - 10%
  - Implementation - 20%
- - Reports and Presentation - 20%
+ - Reports - 20%
+ - Presentation - 10%
 
 Please check [course policy](MSSE Policy) for further details.
