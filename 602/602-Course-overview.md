@@ -44,20 +44,7 @@ Marks will be based on:
 -   Interactivity – Students will be given marks based on witty questions and answers
 
 ## Project
-Below, overview of each project is provided. Further requirements will
-have to be collected and specified by the assigned group members.
-
-### General Requirements
-
-The following are the general requirements of all the projects for MIS course.
-
-1.  SRS will be included in the project
-2.  Project itself will be open source
-3.  Open source technologies must be used
-4.  Must be hosted using open source technologies (if web based)
-5.  Will have to be maintained through classroom.github.com. Link
-    details will be specified by course supervisors
-6.  Will contain a manual that will be usable by layman
+Please check the [Projects Section](602 Projects) for description related to projects.
 
 ### Marking Criteria
 
