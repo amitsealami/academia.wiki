@@ -5,7 +5,7 @@ Overview
 BSSE
 - 602
   - [Course overview](602 Course overview)
-  - [Projects](Projects)
+  - [Projects](602 Projects)
 
 MSSE
 - Software Data Analysis
