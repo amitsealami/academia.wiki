@@ -1,7 +1,7 @@
 The course is divided to two major segments, which are Literature Study (before midterm) and Implementation (after midterm).
 
 ## Literature Study
-Students are required to study and prepare full reports on provided research papers for the period before mid term.
+Students are required to study and prepare full reports on research papers for the period before mid term. The research papers for session 2016 can be accessed from [here](https://goo.gl/OfHurf). 
 
 Reports will answer questions including but not limited to the following ones:
 
