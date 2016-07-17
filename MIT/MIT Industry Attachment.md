@@ -37,7 +37,7 @@ Each student will be assigned a mentor. A mentor will review the following works
 Weekly and monthly reports will NOT contain confidential information and will have to be signed and sealed by the industrial supervisor for verification.
 
 ### Evaluation from Industrial Supervisor
-Please check [Attachment](PDF/MIT Employee Evaluation Form.PDF).
+Please check [Attachment](PDF/MIT Employee Evaluation Form.pdf).
 
 ### Presentation
 Presentation will take place in front of a committee, where the supervisor, evening program committee members and other faculty members will be present and will evaluation the student based on:
