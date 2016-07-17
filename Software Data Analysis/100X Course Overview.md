@@ -40,7 +40,7 @@ Continuous Evaluation - 50%
 
  - Mid term Exam - 10%
  - Implementation - 20%
- - Reports - 20%
+ - Reports - 10%
  - Presentation - 10%
 
 Please check [course policy](MSSE Policy) for further details.
