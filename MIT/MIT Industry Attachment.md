@@ -1,45 +1,49 @@
 Whole period: 12 weeks
 
-## Activities
-Students will inform the following within the first week:
+## Initial Activities
+An offer letter, accepting a student as part of the industrial attachment program in the organization, will have to be submitted to IIT one week before the beginning of industrial attachment program. The letter will cover:
 
 - Industrial Attachment provider name
 - Position at the organization
 - Role at the organization
-- Name and designation of industrial supervisor
+- Name and designation of Industrial Supervisor
 
 ## Assessment
 There will be four assessments. These are:
 
-1. Continuous Evaluation (50)
-2. Evaluation from Industrial Supervisor (60)
-3. Presentation (20)
-4. Final Report (20)
+1. Continuous Evaluation (40)
+2. Evaluation from Industrial Supervisor (50)
+3. Midterm (20)
+4. Presentation (20)
+5. Final Report (20)
 
 ### Continuous Evaluation (50)
 
-Each student will be assigned a mentor. A mentor will review the following works:
+Each student will be assigned a mentor (faculty member of IIT). A mentor will review the following works:
 
 - Weekly Report of activities (2 x 10 = 20)
     - Learning
     - Work
 
-- Monthly Reports (3 x 10 = 30)
+- Monthly Reports (2 x 10 = 20)
     -  1st Report will cover
         - organizational structure
         - principal activities of the organization
         - relationship with supervisor and colleagues
         - work description in chronological sequence for the first 4 weeks
         - objectives of work
-    - 2nd and 3rd report will focus on activities and learning
+    - 2nd report will focus on activities and learning
 
-Reports will NOT contain confidential information and will have to be signed and sealed by the industrial supervisor for verification.
+Reports will NOT contain confidential information and will have to be signed and sealed by the industrial supervisor for verification. Mentors are required to submit the weekly and monthly reports to the EPMO after evaluation.
+
+## Midterm (20)
+In midterm, EPMO members, mentors and faculty members will evaluate the student's current progress of learning and activities. They will also provide feedback.
 
 ### Evaluation from Industrial Supervisor (60)
 Please check [Attachment](PDF/MIT Employee Evaluation Form.pdf).
 
 ### Presentation (20)
-Presentation will take place in front of a committee, where the supervisor, evening program committee members and other faculty members will be present and will evaluation the student based on:
+Presentation will take place in front of a committee, where the supervisor, EPMO members and other faculty members will be present and will evaluation the student based on:
 
 - Overall industrial experience
 - Work done at Industry
