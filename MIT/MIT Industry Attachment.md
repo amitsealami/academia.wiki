@@ -37,7 +37,7 @@ Each student will be assigned a mentor (faculty member of IIT). A mentor will re
 Reports will NOT contain confidential information and will have to be signed and sealed by the industrial supervisor for verification. Mentors are required to submit the weekly and monthly reports to the EPMO after evaluation.
 
 ## Midterm (20)
-In midterm, EPMO members, mentors and faculty members will evaluate the student's current progress of learning and activities. They will also provide feedback.
+In midterm, EPMO members, mentors and faculty members will evaluate the student's current progress of learning and activities. They will also provide feedback. By midterm, mentors are requested to submit evaluation of first and second monthly report, and at least 5 weekly reports. 
 
 ### Evaluation from Industrial Supervisor (60)
 Please check [Attachment](PDF/MIT Employee Evaluation Form.pdf).
