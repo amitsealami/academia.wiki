@@ -1,4 +1,4 @@
-Whole period: X weeks
+Whole period: 12 weeks
 
 ## Activities
 Students will inform the following within the first week:
@@ -9,42 +9,49 @@ Students will inform the following within the first week:
 - Name and designation of industrial supervisor
 
 ## Assessment
-There will be three assessments. These are:
+There will be four assessments. These are:
 
-1. Continuous Evaluation
-2. Evaluation from Industrial Supervisor
-3. Presentation
+1. Continuous Evaluation (50)
+2. Evaluation from Industrial Supervisor (60)
+3. Presentation (20)
+4. Final Report (20)
 
-### Continuous Evaluation
+### Continuous Evaluation (50)
+
 Each student will be assigned a mentor. A mentor will review the following works:
-- Weekly Report of activities
+
+- Weekly Report of activities (2 x 10 = 20)
     - Learning
     - Work
-- Monthly Reports
+
+- Monthly Reports (3 x 10 = 30)
     -  1st Report will cover
         - organizational structure
         - principal activities of the organization
         - relationship with supervisor and colleagues
         - work description in chronological sequence for the first 4 weeks
         - objectives of work
-    - 2nd to 2nd last report will focus on activities and learning
-    - Final report will focus on
-        - intellectual learnings
-        - sum of industrial experiences
-        - intellectual contributions
+    - 2nd and 3rd report will focus on activities and learning
 
-Weekly and monthly reports will NOT contain confidential information and will have to be signed and sealed by the industrial supervisor for verification.
+Reports will NOT contain confidential information and will have to be signed and sealed by the industrial supervisor for verification.
 
-### Evaluation from Industrial Supervisor
+### Evaluation from Industrial Supervisor (60)
 Please check [Attachment](PDF/MIT Employee Evaluation Form.pdf).
 
-### Presentation
+### Presentation (20)
 Presentation will take place in front of a committee, where the supervisor, evening program committee members and other faculty members will be present and will evaluation the student based on:
 
 - Overall industrial experience
 - Work done at Industry
 - Intellectual learning
 - Intellectual contributions
+
+### Final report (20)
+This will focus on:
+
+- intellectual learnings
+- sum of industrial experiences
+- intellectual contributions
 
 Draft Version 0.0.2
 
