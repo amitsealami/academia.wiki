@@ -1,4 +1,3 @@
-# Industrial Attachment - MIT
 Whole period: X weeks
 
 ## Activities
