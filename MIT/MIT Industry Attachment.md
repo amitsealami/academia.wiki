@@ -43,7 +43,7 @@ In midterm, EPMO members, mentors and faculty members will evaluate the student'
 Mentors are requested to submit evaluation of first and second monthly report, and at least 5 weekly reports before midterm begins.
 
 ### Evaluation from Industrial Supervisor (60)
-Please check [Attachment](PDF/MIT Employee Evaluation Form.pdf).
+[Evaluation form](PDF/MIT Employee Evaluation Form.pdf) will be provided to Industrial Supervisor.
 
 ### Presentation (20)
 Presentation will take place in front of a committee, where the supervisor, EPMO members and other faculty members will be present and will evaluate the student based on:
@@ -63,4 +63,4 @@ This will focus on:
 
 Draft Version 0.0.3
 
-Previous 0.0.1 version available [here](PDF/MIT Industry Attachment and Project Guideline.pdf).
+Previous 0.0.1 version available at [https://github.com/amitsealami/academia/wiki/PDF/MIT%20Industry%20Attachment%20and%20Project%20Guideline.pdf](https://github.com/amitsealami/academia/wiki/PDF/MIT%20Industry%20Attachment%20and%20Project%20Guideline.pdf).
