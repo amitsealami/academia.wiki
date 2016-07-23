@@ -1,7 +1,7 @@
 Whole period: 12 weeks
 
 ## Initial Activities
-An offer letter, accepting a student as part of the industrial attachment program in the organization, will have to be submitted to IIT one week before the beginning of industrial attachment program. The letter will cover:
+An offer letter, accepting a student as part of the industrial attachment program in the organization, will have to be submitted to IIT 1 week before the beginning of industrial attachment program. The letter will cover:
 
 - Industrial Attachment provider name
 - Position at the organization
@@ -29,17 +29,17 @@ Each student will be assigned a mentor (faculty member of IIT). A mentor will re
 
 - Monthly Reports (2 x 10 = 20)
     -  1st Report will cover
-        - organizational structure
-        - principal activities of the organization
-        - relationship with supervisor and colleagues
-        - work description in chronological sequence for the first 4 weeks
-        - objectives of work
+        - Organizational structure
+        - Activities of the organization
+        - Relationship with supervisor and colleagues
+        - Work description in chronological sequence for the first 4 weeks
+        - Objectives of work
     - 2nd report will focus on activities and learning
 
 Reports will NOT contain confidential information and will have to be signed by the industrial supervisor for verification. Mentors are required to submit the weekly and monthly reports to the EPMO after evaluation.
 
 ## Midterm (20)
-In midterm, EPMO members, mentors and faculty members will evaluate the student's current progress of learning and activities assisted by the weekly and monthly reports. They will also provide feedback.
+In midterm, EPMO members, mentors and faculty members will evaluate the student's current progress of learning and activities assisted by the weekly and monthly reports.
 Mentors are requested to submit evaluation of first and second monthly report, and at least 5 weekly reports before midterm begins.
 
 ### Evaluation from Industrial Supervisor (60)
@@ -57,10 +57,10 @@ Mentors are requested to submit remaining weekly reports after evaluation before
 ### Final report (20)
 This will focus on:
 
-- intellectual learnings
-- sum of industrial experiences
-- intellectual contributions
+- Learnings
+- Sum of industrial experiences
+- Contributions
 
-Draft Version 0.0.2
+Draft Version 0.0.3
 
 Previous 0.0.1 version available [here](PDF/MIT Industry Attachment and Project Guideline.pdf).
