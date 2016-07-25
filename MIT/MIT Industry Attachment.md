@@ -19,7 +19,7 @@ There will be five assessments. These are:
 
 The total marks of 150 will be converted to 100 marks for grading.
 
-### Continuous Evaluation (50)
+### Continuous Evaluation (40)
 
 Each student will be assigned a mentor (faculty member of IIT). A mentor will review the following works:
 
@@ -42,7 +42,7 @@ Reports will NOT contain confidential information and will have to be signed by 
 In midterm, EPMO members, mentors and faculty members will evaluate the student's current progress of learning and activities assisted by the weekly and monthly reports.
 Mentors are requested to submit evaluation of first and second monthly report, and at least 5 weekly reports before midterm begins.
 
-### Evaluation from Industrial Supervisor (60)
+### Evaluation from Industrial Supervisor (50)
 [Evaluation form](PDF/MIT Employee Evaluation Form.pdf) will be provided to Industrial Supervisor.
 
 ### Presentation (20)
