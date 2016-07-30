@@ -15,3 +15,4 @@ MSSE
 
 MIT
 - [Industrial Attachment](MIT-Industry-Attachment)
+- [Case Studies for Strategic Management](MIT Strategic Management Case Studies)
