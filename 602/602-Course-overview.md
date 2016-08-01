@@ -51,10 +51,10 @@ Please check the [Projects Section](602 Projects) for description related to pro
 The project of 100 marks, that will later be converted to total marks of
 35, is distributed as follows:
 
-1.  Understanding Business Process – 25%
-2.  Software Engineering Process, Design, SRS, Coding – 20%
-3.  Documentation – 15%
-4.  Deployment – 40%
+1.  Understanding Business Process – 25% (Group)
+2.  Software Engineering Process, such as Design, SRS, Coding – 20% (Individual)
+3.  Documentation – 15% (Group)
+4.  Deployment – 40% (Group)
 
 ### Last Update
 July 2016
