@@ -20,8 +20,7 @@ The following are the general requirements of all the projects for MIS course.
 2.  Project itself will be open source
 3.  Open source technologies must be used
 4.  Must be hosted using open source technologies (if web based)
-5.  Source code will have to be maintained through classroom.github.com. Link
-    details will be specified by course supervisors
+5.  Source code will have to be maintained through classroom.github.com. Link details will be specified by course supervisors
 6.  Will contain a manual that will be usable by layman
 
 Requirements of each project and description are provided in next

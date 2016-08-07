@@ -1,4 +1,6 @@
-Whole period: 12 weeks
+Industrial Attachment will only be applicable when a student gets in an organization with no prior affiliation. If a student can not manage an Industrial Attachment, he/she will go to project track.
+
+Duration: 12 weeks
 
 ## Initial Activities
 An offer letter, accepting a student as part of the industrial attachment program in the organization, will have to be submitted to IIT 1 week before the beginning of industrial attachment program. The letter will cover:
