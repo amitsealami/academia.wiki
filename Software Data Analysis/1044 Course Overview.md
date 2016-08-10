@@ -1,3 +1,6 @@
+## Course Objective
+To describe, predict and improve the development, maintenance, and management of complex software systems, it is necessary to collect, gather and understand data available from software life cycle – including documentation, source code, issues, bug reports, feedback, test cases and execution traces or logs. By utilizing analytical and visualization techniques on the available data, software analytics practitioners will be able to obtain information that will give insight to further improve the processes related to engineering software.
+
 The course is divided to two major segments, which are Literature Study (before midterm) and Implementation (after midterm).
 
 ## Literature Study
@@ -44,3 +47,6 @@ Continuous Evaluation - 50%
  - Presentation - 10%
 
 Please check [course policy](MSSE Policy) for further details.
+
+##  Course Pre-requisites
+Software Requirements Specification and Analysis (SE 406), Design Patterns (SE506), Software Testing and Quality Assurance (SE 605), Software Design and Analysis (SE 606), Computer, Data and Network Security (CSE 802), Formal Methods and Models in Software Engineering (MS1002), Distributed Software Engineering (MS 1004)

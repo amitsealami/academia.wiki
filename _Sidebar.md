@@ -11,7 +11,7 @@ BSSE
 
 MSSE
 - Software Data Analysis
-    - [Course Overview](100X Course Overview)
+    - [Course Overview](1044 Course Overview)
 
 MIT
 - [Industrial Attachment](MIT-Industry-Attachment)
