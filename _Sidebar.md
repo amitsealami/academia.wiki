@@ -10,7 +10,7 @@ BSSE
     - [Course Overview](80X - Software Metrics)
 
 MSSE
-- Software Data Analysis
+- Software Analytics
     - [Course Overview](1044 Course Overview)
 
 MIT

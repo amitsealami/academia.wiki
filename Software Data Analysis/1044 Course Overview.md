@@ -1,4 +1,4 @@
-## Course Objective
+## Software Analytics
 To describe, predict and improve the development, maintenance, and management of complex software systems, it is necessary to collect, gather and understand data available from software life cycle – including documentation, source code, issues, bug reports, feedback, test cases and execution traces or logs. By utilizing analytical and visualization techniques on the available data, software analytics practitioners will be able to obtain information that will give insight to further improve the processes related to engineering software.
 
 The course is divided to two major segments, which are Literature Study (before midterm) and Implementation (after midterm).
