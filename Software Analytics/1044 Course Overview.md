@@ -56,18 +56,18 @@ Software Requirements Specification and Analysis (SE 406), Design Patterns (SE50
 
 ## References
 
-[1] Zhang, D.; Han, S.; Dang, Y.; Lou, J.-G.; Zhang, H. and Xie, T. (2013). Software analytics in practice, IEEE software 30 : 30-37.
-[2] Zhang, D.; Dang, Y.; Lou, J.-G.; Han, S.; Zhang, H. and Xie, T. (2011). Software analytics as a learning case in practice: Approaches and experiences: 55-58.
-[3] Ding, R.; Fu, Q.; Lou, J. G.; Lin, Q.; Zhang, D. and Xie, T. (2014). Mining historical issue repositories to heal large-scale online service systems: 311-322.
-[4] Yu, X.; Han, S.; Zhang, D. and Xie, T. (2014). Comprehending performance from real-world execution traces: A device-driver case,  49 : 193-206.
-[5] Fu, Q.; Zhu, J.; Hu, W.; Lou, J.-G.; Ding, R.; Lin, Q.; Zhang, D. and Xie, T. (2014). Where do developers log? an empirical study on logging practices in industry: 24-33.
-[6] Lou, J.-G.; Lin, Q.; Ding, R.; Fu, Q.; Zhang, D. and Xie, T. (2013). Software analytics for incident management of online services: An experience report: 475-485.
-[7] Xiao, X.; Han, S.; Zhang, D. and Xie, T. (2013). Context-sensitive delta inference for identifying workload-dependent performance bottlenecks: 90-100.
-[8] Fu, Q.; Lou, J.-G.; Lin, Q.; Ding, R.; Zhang, D. and Xie, T. (2013). Contextual analysis of program logs for understanding system behaviors: 397-400.
-[9] Fu, Q.; Lou, J.-G.; Lin, Q.-W.; Ding, R.; Zhang, D.; Ye, Z. and Xie, T. (2012). Performance issue diagnosis for online service systems: 273-278.
-[10] Han, S.; Dang, Y.; Ge, S.; Zhang, D. and Xie, T. (2012). Performance debugging in the large via mining millions of stack traces: 145-155.
-[11] Wang, J.; Dang, Y.; Zhang, H.; Chen, K.; Xie, T. and Zhang, D. (2013). Mining succinct and high-coverage API usage patterns from source code: 319-328.
-[12] Tao, Y.; Dang, Y.; Xie, T.; Zhang, D. and Kim, S. (2012). How do software engineers understand code changes?: an exploratory study in industry: 51.
-[13] Dang, Y.; Zhang, D.; Ge, S.; Chu, C.; Qiu, Y. and Xie, T. (2012). XIAO: tuning code clones at hands of engineers in practice: 369-378.
-[14] Li, S.; Zhou, H.; Lin, H.; Xiao, T.; Lin, H.; Lin, W. and Xie, T. (2013). A characteristic study on failures of production distributed data-parallel programs: 963-972.
-[15] Zheng, W.; Ma, H.; Lyu, M. R.; Xie, T. and King, I. (2011). Mining test oracles of web search engines: 408-411.
+1. Zhang, D.; Han, S.; Dang, Y.; Lou, J.-G.; Zhang, H. and Xie, T. (2013). Software analytics in practice, IEEE software 30 : 30-37.
+1. Zhang, D.; Dang, Y.; Lou, J.-G.; Han, S.; Zhang, H. and Xie, T. (2011). Software analytics as a learning case in practice: Approaches and experiences: 55-58.
+1. Ding, R.; Fu, Q.; Lou, J. G.; Lin, Q.; Zhang, D. and Xie, T. (2014). Mining historical issue repositories to heal large-scale online service systems: 311-322.
+1. Yu, X.; Han, S.; Zhang, D. and Xie, T. (2014). Comprehending performance from real-world execution traces: A device-driver case,  49 : 193-206.
+1. Fu, Q.; Zhu, J.; Hu, W.; Lou, J.-G.; Ding, R.; Lin, Q.; Zhang, D. and Xie, T. (2014). Where do developers log? an empirical study on logging practices in industry: 24-33.
+1. Lou, J.-G.; Lin, Q.; Ding, R.; Fu, Q.; Zhang, D. and Xie, T. (2013). Software analytics for incident management of online services: An experience report: 475-485.
+1. Xiao, X.; Han, S.; Zhang, D. and Xie, T. (2013). Context-sensitive delta inference for identifying workload-dependent performance bottlenecks: 90-100.
+1. Fu, Q.; Lou, J.-G.; Lin, Q.; Ding, R.; Zhang, D. and Xie, T. (2013). Contextual analysis of program logs for understanding system behaviors: 397-400.
+1. Fu, Q.; Lou, J.-G.; Lin, Q.-W.; Ding, R.; Zhang, D.; Ye, Z. and Xie, T. (2012). Performance issue diagnosis for online service systems: 273-278.
+1. Han, S.; Dang, Y.; Ge, S.; Zhang, D. and Xie, T. (2012). Performance debugging in the large via mining millions of stack traces: 145-155.
+1. Wang, J.; Dang, Y.; Zhang, H.; Chen, K.; Xie, T. and Zhang, D. (2013). Mining succinct and high-coverage API usage patterns from source code: 319-328.
+1. Tao, Y.; Dang, Y.; Xie, T.; Zhang, D. and Kim, S. (2012). How do software engineers understand code changes?: an exploratory study in industry: 51.
+1. Dang, Y.; Zhang, D.; Ge, S.; Chu, C.; Qiu, Y. and Xie, T. (2012). XIAO: tuning code clones at hands of engineers in practice: 369-378.
+1. Li, S.; Zhou, H.; Lin, H.; Xiao, T.; Lin, H.; Lin, W. and Xie, T. (2013). A characteristic study on failures of production distributed data-parallel programs: 963-972.
+1. Zheng, W.; Ma, H.; Lyu, M. R.; Xie, T. and King, I. (2011). Mining test oracles of web search engines: 408-411.
