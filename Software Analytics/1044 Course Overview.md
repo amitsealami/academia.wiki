@@ -50,3 +50,6 @@ Please check [course policy](MSSE Policy) for further details.
 
 ##  Course Pre-requisites
 Software Requirements Specification and Analysis (SE 406), Design Patterns (SE506), Software Testing and Quality Assurance (SE 605), Software Design and Analysis (SE 606), Computer, Data and Network Security (CSE 802), Formal Methods and Models in Software Engineering (MS1002), Distributed Software Engineering (MS 1004)
+
+
+<script src="https://bibbase.org/show?bib=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Famitsealami%2Facademia%2Ffiles%2F1044_syllabusPaper.bib&jsonp=1"></script>
