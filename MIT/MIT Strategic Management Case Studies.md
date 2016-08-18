@@ -5,7 +5,7 @@
 2. [Business to Business - Alibaba.com](https://drive.google.com/open?id=0ByOJ0-BLVUn4Uk04Zzd5c2JOUWc)
 3. [Yahoo! : Rise and Fall](https://drive.google.com/open?id=0ByOJ0-BLVUn4UFRmeUpYdU5sZ3M)
 4. [Telecommunication in Bangladesh - Competition and Equilibrium](https://drive.google.com/file/d/0ByOJ0-BLVUn4eE5PZndxOG9MSGM/view?usp=sharing)
-5. [Nike: Sweatshop and Business Ethics](https://drive.google.com/file/d/0ByOJ0-BLVUn4XzJNaE5LUEdJb2M/view?usp=sharing)
+5. [Nike: Sweatshop and Business Ethics](https://drive.google.com/file/d/0ByOJ0-BLVUn4QXNRQ05KV0hIX1U/view?usp=sharing)
 6. [Boeing Commercial Aircraft](https://drive.google.com/file/d/0ByOJ0-BLVUn4XzJNaE5LUEdJb2M/view?usp=sharing)
 7. [The Evolution of Small Package Express Delivery Industry](https://drive.google.com/file/d/0ByOJ0-BLVUn4VDE0M2pSVlF6Y3M/view?usp=sharing)
 8. [Pokemon go and Niantic Labs](https://drive.google.com/open?id=0ByOJ0-BLVUn4QmxacXAwd2VaTms)
