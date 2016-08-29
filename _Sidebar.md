@@ -19,3 +19,7 @@ MIT
 - Courses
     - Strategic Management
         - [Case Studies for Strategic Management](MIT Strategic Management Case Studies)
+
+PGDIT
+- Courses
+    - [PGD207 - Mobile Applications](PGD207 - Mobile Applications)
