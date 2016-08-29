@@ -7,7 +7,7 @@ BSSE
   - [Course overview](602 Course overview)
   - [Projects](602 Projects)
 - Software Metrics
-    - [Course Overview](80X - Software Metrics)
+    - [Course Overview](843 - Software Metrics)
 
 MSSE
 - Software Analytics
