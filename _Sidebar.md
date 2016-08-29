@@ -3,7 +3,7 @@ Overview
     - [MSSE](MSSE Policy)
 
 BSSE
-- 602
+- 602 Management Information Systems
   - [Course overview](602 Course overview)
   - [Projects](602 Projects)
 - Software Metrics
@@ -14,5 +14,8 @@ MSSE
     - [Course Overview](1044 Course Overview)
 
 MIT
-- [Industrial Attachment](MIT-Industry-Attachment)
-- [Case Studies for Strategic Management](MIT Strategic Management Case Studies)
+- Guideline
+    - [Industrial Attachment](MIT-Industry-Attachment)
+- Courses
+    - Strategic Management
+        - [Case Studies for Strategic Management](MIT Strategic Management Case Studies)
