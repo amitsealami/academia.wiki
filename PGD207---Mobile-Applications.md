@@ -34,10 +34,12 @@ The classes are loosely based on the materials from http://developers.android.co
     - Saving Data in SQL Databases
 
 ### Marks Distribution
-Continuous Lab Assignments  	30
-Final Project	                20
-Mid Term Examination	        20
-Final Examination	        30
+| Topic | Marks |
+| --- | --- |
+|Continuous Lab Assignments|  	30|
+|Final Project	           |    20|
+|Mid Term Examination	   |    20|
+|Final Examination	   |    30|
 
 
 ### Project
