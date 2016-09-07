@@ -6,6 +6,7 @@
 - Md. Saeed Siddik
 
 ### Course Objective
+To support availability and portability of computing device, mobile phones became essential part of daily life. Thus, Mobile Applications are the main features of a mobile phone, which are used to solve several daily problems. This course will cover the mobile application coding, emulator usages, application deployment, and other issues related to mobile application developments. After completing this course, learners will gain the theoretical idea of mobile application development, and hands on experience of development issues.  
 
 ### Class Distribution
 The classes are loosely based on the materials from http://developers.android.com. The classes breakdown is as follows:
@@ -33,5 +34,11 @@ The classes are loosely based on the materials from http://developers.android.co
     - Saving Data in SQL Databases
 
 ### Marks Distribution
+Continuous Lab Assignments  	30
+Final Project	                20
+Mid Term Examination	        20
+Final Examination	        30
+
 
 ### Project
+To be noticed later.
