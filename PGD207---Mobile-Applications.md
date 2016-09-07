@@ -10,6 +10,10 @@ To support availability and portability of computing device, mobile phones becam
 
 ### Class Distribution
 The classes are loosely based on the materials from http://developers.android.com. The classes breakdown is as follows:
+- Introductory Class 
+    - Course Curriculum
+    - About Mobile Application 
+    - Mobile Application Development History  
 - Creating First Android Project
     - Creating an Android Project
     - Running Your Application
