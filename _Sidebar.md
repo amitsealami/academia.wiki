@@ -6,8 +6,10 @@ BSSE
 - 602 Management Information Systems
   - [Course overview](602 Course overview)
   - [Projects](602 Projects)
-- Software Metrics
+- 843 Software Metrics
     - [Course Overview](843 - Software Metrics)
+- 801 Software Project
+    - [Guideline](SE: 801 – Overview and Guideline)
 
 MSSE
 - Software Analytics
