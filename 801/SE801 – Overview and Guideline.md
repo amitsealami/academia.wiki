@@ -1,4 +1,3 @@
-# SE: 801 – Overview and Guideline
 Last Updated 2016.
 ### Overview
 
