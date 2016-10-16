@@ -6,14 +6,14 @@
 - Md. Saeed Siddik
 
 ### Course Objective
-To support availability and portability of computing device, mobile phones became essential part of daily life. Thus, Mobile Applications are the main features of a mobile phone, which are used to solve several daily problems. This course will cover the mobile application coding, emulator usages, application deployment, and other issues related to mobile application developments. After completing this course, learners will gain the theoretical idea of mobile application development, and hands on experience of development issues.  
+To support availability and portability of computing device, mobile phones became essential part of daily life. Thus, Mobile Applications are the main features of a mobile phone, which are used to solve several daily problems. This course will cover the mobile application coding, emulator usages, application deployment, and other issues related to mobile application developments. After completing this course, learners will gain the theoretical idea of mobile application development, and hands on experience of development issues.
 
 ### Class Distribution
-The classes are loosely based on the materials from http://developers.android.com. The classes breakdown is as follows:
-- Introductory Class 
+The classes are loosely based on the materials from [http://developers.android.com](https://developer.android.com/training/index.html). The class breakdown is as follows:
+- Introductory Class
     - Course Curriculum
-    - About Mobile Application 
-    - Mobile Application Development History  
+    - About Mobile Application
+    - Mobile Application Development History
 - Creating First Android Project
     - Creating an Android Project
     - Running Your Application
