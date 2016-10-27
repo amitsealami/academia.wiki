@@ -119,10 +119,10 @@ shown in Figure 1.
 
 ## Prepared by
 
-BSSE 4<sup>th</sup> year | Program Committee 2016
-:- | :-
-Dr. Md. Shariful Islam |  Dr. Kazi Muheymin-Us-Sakib
-Asif Imran | Amit Seal Ami
+| BSSE 4<sup>th</sup> year | Program Committee 2016 |
+| --- | ---|
+| Dr. Md. Shariful Islam |  Dr. Kazi Muheymin-Us-Sakib |
+| Asif Imran | Amit Seal Ami | 
 
 
 #### Compiled by
