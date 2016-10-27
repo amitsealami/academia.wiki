@@ -115,14 +115,15 @@ There are five marking factors, which are:
 Each stage will take place with at least 4 weeks duration in between, as
 shown in Figure 1.
 
-![Figure of Timeline](images/801/timeline.svg)
+![Figure of Timeline](images/801/timeline.png)
 
 ## Prepared by
 
 BSSE 4<sup>th</sup> year | Program Committee 2016
-:-| :-
+:- | :-
 Dr. Md. Shariful Islam |  Dr. Kazi Muheymin-Us-Sakib
 Asif Imran | Amit Seal Ami
+
 
 #### Compiled by
 Amit Seal Ami
