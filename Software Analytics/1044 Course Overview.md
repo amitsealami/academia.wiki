@@ -7,7 +7,7 @@ The course is divided to two major segments, which are Literature Study (before 
 Course Outline: Overview of Software Analytics[1][2], Performance analysis,[3], [4], [5], [6], [7], [8], [9], [10], Productivity analysis[11] [12], Security Analysis [13], Dependability of Data-Analytics Systems [14], [15].
 
 ## Literature Study
-Students are required to study and prepare full reports on research papers for the period before mid term. The research papers for session 2016 can be accessed from [here](https://goo.gl/OfHurf).
+Students are required to study and prepare full reports on research papers for the period before mid term. The research papers for session 2016 can be accessed from [here](https://drive.google.com/drive/folders/0ByOJ0-BLVUn4WGM0Z25Fd005RWs?usp=sharing).
 
 Reports will answer questions including but not limited to the following ones:
 
