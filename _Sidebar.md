@@ -7,9 +7,9 @@ BSSE
   - [Course overview](602-Course-overview)
   - [Projects](602-Projects)
 - 843 Software Metrics
-    - [Course Overview](843-Software Metrics)
+    - [Course Overview](843-Software-Metrics)
 - 801 Software Project
-    - [Guideline](SE801–Overview and Guideline)
+    - [Guideline](SE801–Overview-and-Guideline)
 
 MSSE
 - Software Analytics
