@@ -1,6 +1,6 @@
 Overview
 - Course Policy
-    - [MSSE](MSSE-Policy)
+    - [MSSE/BSSE](MSSE-Policy)
 
 BSSE
 - 602 Management Information Systems
