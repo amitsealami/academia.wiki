@@ -2,7 +2,7 @@ Overview
 - Course Policy
     - [MSSE](MSSE-Policy)
     - [BSSE](BSSE-Policy)
-BSSE
+
 - 602 Management Information Systems
   - [Course overview](602-Course-overview)
   - [Projects](602-Projects)
